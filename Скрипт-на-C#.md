@@ -1,4 +1,4 @@
-Для быстрого написания скрипта на `**C#**`, который можно запустить из командной строки как `**bat-**`файл можно использовать [следующую заготовку](https://github.com/lionsoft/DeveloperGuide/blob/master/files/C%23-script.bat):
+Для быстрого написания скрипта на **`C#`**, который можно запустить из командной строки как **`bat-`** файл можно использовать [следующую заготовку](https://github.com/lionsoft/DeveloperGuide/blob/master/files/C%23-script.bat):
 ```C#
 /*
 @echo off && cls
